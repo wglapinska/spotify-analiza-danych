@@ -1,5 +1,5 @@
-pandas
-matplotlib
-seaborn
-scipy
+pandas>=2.2,<4
+matplotlib>=3.10,<4
+seaborn>=0.13.2,<0.14
+scipy>=1.15,<2
 jupyter
